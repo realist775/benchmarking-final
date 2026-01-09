@@ -1,391 +1,433 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ALPSWOOD Strategic Dashboard | Growth Analyst</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Premium Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALPSWOOD Strategic Dashboard | Growth Analyst</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@300;400;600;800&display=swap"
+    rel="stylesheet"
+  >
 </head>
+
 <body class="dark-theme">
-    <!-- Navigation -->
-    <nav class="glass-nav">
-        <div class="logo">ALPSWOOD <span>ANALYTICS</span></div>
-        <ul class="nav-links">
-            <li><a href="#overview">개요</a></li>
-            <li><a href="#market-map">시장 포지션</a></li>
-            <li><a href="#competitors">경쟁사 분석</a></li>
-            <li><a href="#strategy">전략</a></li>
-            <li><a href="#roadmap">로드맵</a></li>
-        </ul>
-        <div class="status-badge">Live Strategy v1.0</div>
-    </nav>
-    <!-- Header / Hero -->
-    <header id="overview" class="hero-section">
-        <div class="hero-content fade-in-up">
-            <h4 class="sub-title">E-commerce Benchmarking & Growth Strategy</h4>
-            <h1 class="main-title">ALPSWOOD <br>Market Entry Strategy</h1>
-            <p class="desc">Naver Smart Store 상위 1% 도약을 위한 경쟁사 심층 분석 및 실행 로드맵 대시보드</p>
-            
-            <div class="kpi-grid">
-                <div class="kpi-card">
-                    <span class="label">Target Market</span>
-                    <strong class="value">DIY & B2B</strong>
-                    <span class="trend">Hybrid Model</span>
-                </div>
-                <div class="kpi-card">
-                    <span class="label">Competitors Analyzed</span>
-                    <strong class="value">10</strong>
-                    <span class="trend">Leading Brands</span>
-                </div>
-                <div class="kpi-card">
-                    <span class="label">Growth Goal</span>
-                    <strong class="value">Big Power</strong>
-                    <span class="trend">in 6 Months</span>
-                </div>
-                <div class="kpi-card">
-                    <span class="label">Core Strategy</span>
-                    <strong class="value">Trust + Content</strong>
-                    <span class="trend">Service Differentiation</span>
-                </div>
-            </div>
-        </div>
-        <div class="hero-bg-accent"></div>
-    </header>
-    <main>
-        <!-- Section: Market Positioning Map -->
-        <section id="market-map" class="section-container scroll-reveal">
-            <div class="section-header">
-                <h2>Market Positioning Map</h2>
-                <p>시장 내 주요 경쟁사들의 위치와 ALPSWOOD가 지향해야 할 Blue Ocean</p>
-            </div>
-            <div class="matrix-container">
-                <!-- X-Y Axis Labels -->
-                <div class="axis-y-top">High Price (Premium)</div>
-                <div class="axis-y-bottom">Low Price (Budget)</div>
-                <div class="axis-x-left">Material Only (Product)</div>
-                <div class="axis-x-right">Solution & Service</div>
-                <!-- Quadrants -->
-                <div class="quadrant q1">
-                    <span class="q-label">Premium Solutions</span>
-                    <div class="competitor-dot" style="top: 20%; left: 80%;" data-name="제이J우드">제이J우드</div>
-                    <div class="competitor-dot" style="top: 30%; left: 70%;" data-name="이우드">이우드</div>
-                    <div class="competitor-dot target-dot pulsate" style="top: 35%; left: 85%;" data-name="ALPSWOOD (Target)">ALPSWOOD</div>
-                </div>
-                <div class="quadrant q2">
-                    <span class="q-label">High-End Materials</span>
-                    <div class="competitor-dot" style="top: 25%; left: 20%;" data-name="다윈씨엔아이">다윈씨엔아이</div>
-                    <div class="competitor-dot" style="top: 40%; left: 30%;" data-name="메인우드">메인우드</div>
-                </div>
-                <div class="quadrant q3">
-                    <span class="q-label">Commodity Market</span>
-                    <div class="competitor-dot" style="top: 80%; left: 20%;" data-name="목재나라">목재나라</div>
-                    <div class="competitor-dot" style="top: 70%; left: 30%;" data-name="독도철강">독도철강</div>
-                </div>
-                <div class="quadrant q4">
-                    <span class="q-label">Service/DIY Optimized</span>
-                    <div class="competitor-dot" style="top: 60%; left: 80%;" data-name="우드스토어">우드스토어</div>
-                    <div class="competitor-dot" style="top: 65%; left: 70%;" data-name="우드엔락">우드엔락</div>
-                    <div class="competitor-dot" style="top: 75%; left: 75%;" data-name="아마존우드">아마존우드</div>
-                </div>
-                
-                <!-- Cross Lines -->
-                <div class="line-x"></div>
-                <div class="line-y"></div>
-            </div>
-        </section>
-        <!-- Section: Competitor Benchmarking -->
-        <section id="competitors" class="section-container scroll-reveal">
-            <div class="section-header">
-                <h2>Competitor Deep Dive</h2>
-                <p>10개 핵심 경쟁사의 생존 전략과 약점 분석 (카드를 클릭하여 상세 분석 확인)</p>
-            </div>
-            
-            <div class="filter-bar">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="material">자재/건축</button>
-                <button class="filter-btn" data-filter="diy">DIY/소품</button>
-                <button class="filter-btn" data-filter="special">특수/합성목</button>
-            </div>
-            <div class="cards-grid" id="competitor-grid">
-                <!-- Javascript will populate this -->
-            </div>
-        </section>
-        <!-- Section: Comparison Matrix -->
-        <section id="comparison" class="section-container scroll-reveal">
-            <div class="section-header">
-                <h2>Strategy Comparison</h2>
-                <p>주요 전략 요소별 경쟁사 vs ALPSWOOD 비교</p>
-            </div>
-            <div class="table-wrapper">
-                <table class="strategy-table">
-                    <thead>
-                        <tr>
-                            <th>Brand</th>
-                            <th>Pricing Strategy</th>
-                            <th>Target Audience</th>
-                            <th>Key Differentiator</th>
-                            <th>Weakness</th>
-                        </tr>
-                    </thead>
-                    <tbody id="comparison-table-body">
-                        <!-- JS populated -->
-                    </tbody>
-                </table>
-            </div>
-        </section>
-        <!-- Section: ALPSWOOD Strategy (SWOT) -->
-        <section id="strategy" class="section-container scroll-reveal">
-            <div class="section-header">
-                <h2>ALPSWOOD Growth Strategy</h2>
-                <p>SWOT 분석에 기반한 Cross-Strategy 및 실행 방안</p>
-            </div>
-            <div class="swot-grid">
-                <div class="swot-box strength">
-                    <h3>Strength (S)</h3>
-                    <ul class="swot-list">
-                        <li>소싱 및 선별 능력</li>
-                        <li>유연한 의사결정</li>
-                        <li>고객 중심 마인드셋</li>
-                    </ul>
-                </div>
-                <div class="swot-box weakness">
-                    <h3>Weakness (W)</h3>
-                    <ul class="swot-list">
-                        <li>낮은 인지도/리뷰 0</li>
-                        <li>초기 마케팅 자금 한계</li>
-                    </ul>
-                </div>
-                <div class="swot-box opportunity">
-                    <h3>Opportunity (O)</h3>
-                    <ul class="swot-list">
-                        <li>DIY/집꾸미기 트렌드</li>
-                        <li>기존 업체의 불친절함</li>
-                        <li>소량 재단 니즈 증가</li>
-                    </ul>
-                </div>
-                <div class="swot-box threat">
-                    <h3>Threat (T)</h3>
-                    <ul class="swot-list">
-                        <li>원자재가 상승</li>
-                        <li>플랫폼(알리/테무) 공습</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="execution-cards">
-                <div class="exec-card so-strategy">
-                    <div class="tag">S-O Strategy</div>
-                    <h4>친절한 목재소 브랜딩</h4>
-                    <p>기존 업체의 불친절함을 기회로, 소량/정밀 재단 니즈를 적극 수용하여 'DIY 성지'로 포지셔닝</p>
-                </div>
-                <div class="exec-card st-strategy">
-                    <div class="tag">S-T Strategy</div>
-                    <h4>서비스 & 콘텐츠 무장</h4>
-                    <p>단순 자재 판매를 넘어 가공 서비스와 교육 콘텐츠를 결합하여 저가 공산품 공습 방어</p>
-                </div>
-                <div class="exec-card wo-strategy">
-                    <div class="tag">W-O Strategy</div>
-                    <h4>시드 리뷰 & 바이럴</h4>
-                    <p>목공 커뮤니티 무료 나눔 이벤트 등을 통해 1개월 내 '진성 리뷰 100개' 확보 집중</p>
-                </div>
-                <div class="exec-card wt-strategy">
-                    <div class="tag">W-T Strategy</div>
-                    <h4>Lean & Niche</h4>
-                    <p>마진율 높고 파손 적은 '소품/하드우드' 카테고리 핀셋 공략으로 초기 리스크 최소화</p>
-                </div>
-            </div>
-        </section>
-        <!-- Section: Roadmap -->
-        <section id="roadmap" class="section-container scroll-reveal">
-            <div class="section-header">
-                <h2>Growth Roadmap: 0 to 6 Months</h2>
-                <p>단계별 실행 목표와 달성 지표</p>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-line"></div>
-                
-                <!-- Month 0-1 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="phase-badge">Phase 1</span>
-                        <h3>Foundation (0~1 Month)</h3>
-                        <p class="goal"><strong>Goal:</strong> 상품 50개 등록, 리뷰 10개, 찜 50개</p>
-                        <ul class="checklist">
-                            <li>상세페이지 템플릿(신뢰형) 구축</li>
-                            <li>체험단 운영 (초기 리뷰 확보)</li>
-                            <li>배송 파손 방지 시스템(포장) 확립</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Month 1-3 -->
-                <div class="timeline-item right">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="phase-badge">Phase 2</span>
-                        <h3>Traction (1~3 Months)</h3>
-                        <p class="goal"><strong>Goal:</strong> 파워 등급 달성, 메인 키워드 노출</p>
-                        <ul class="checklist">
-                            <li>'한 달 사용 리뷰' 이벤트 강화</li>
-                            <li>지식인/블로그 바이럴 마케팅</li>
-                            <li>기획전: "망치질 한 번으로 끝" 세트 출시</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Month 3-6 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="phase-badge">Phase 3</span>
-                        <h3>Scale-Up (3~6 Months)</h3>
-                        <p class="goal"><strong>Goal:</strong> 빅파워 도전, 월 매출 안정화</p>
-                        <ul class="checklist">
-                            <li>카테고리 확장 (철물, 오일 등 연관상품)</li>
-                            <li>유튜브 숏폼(Reels) 콘텐츠 시작</li>
-                            <li>재구매 고객 대상 CRM (시크릿 쿠폰)</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Month 6+ -->
-                <div class="timeline-item right">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="phase-badge">Phase 4</span>
-                        <h3>Branding (6+ Months)</h3>
-                        <p class="goal"><strong>Goal:</strong> Category Killer 등극</p>
-                        <ul class="checklist">
-                            <li>ALPSWOOD PB 상품 출시</li>
-                            <li>오프라인 쇼룸/공방 연계 검토</li>
-                            <li>B2B 전용몰 오픈</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    <!-- Footer -->
-    <footer class="aw-footer" role="contentinfo">
-  <div class="aw-footer__wrap">
-    <!-- Brand -->
-    <div class="aw-footer__brand">
-      <div class="aw-footer__logo">ALPSWOOD</div>
-      <p class="aw-footer__tagline">
-        목재 시장의 정보 비대칭을 줄이고, 초보자부터 전문가까지 “실패 없는 선택”을 돕는
-        <span class="aw-footer__hl">Wood Intelligence Platform</span>입니다.
-        데이터 기반 소싱, 고객 중심 커스텀 재단, 투명한 가격으로
-        대한민국 No.1 온라인 목재 플랫폼을 지향합니다.
+
+  <!-- Navigation -->
+  <nav class="glass-nav">
+    <div class="logo">ALPSWOOD <span>ANALYTICS</span></div>
+    <ul class="nav-links">
+      <li><a href="#overview">개요</a></li>
+      <li><a href="#market-map">시장 포지션</a></li>
+      <li><a href="#competitors">경쟁사 분석</a></li>
+      <li><a href="#strategy">전략</a></li>
+      <li><a href="#roadmap">로드맵</a></li>
+    </ul>
+    <div class="status-badge">실시간 전략 v1.0</div>
+  </nav>
+
+  <!-- Header / Hero -->
+  <header id="overview" class="hero-section">
+    <div class="hero-content fade-in-up">
+      <h4 class="sub-title">이커머스 벤치마킹 & 성장 전략</h4>
+      <h1 class="main-title">ALPSWOOD <br>시장 진입 전략</h1>
+      <p class="desc">
+        네이버 스마트스토어 상위 1% 도약을 위한<br>
+        경쟁사 심층 분석 및 실행 로드맵 대시보드
       </p>
 
-      <div class="aw-footer__badges" aria-label="서비스 핵심 가치">
-        <span class="aw-badge">데이터 기반 소싱</span>
-        <span class="aw-badge">커스텀 재단</span>
-        <span class="aw-badge">투명한 가격</span>
-        <span class="aw-badge">빠른 상담</span>
-      </div>
-    </div>
-
-    <!-- Info Columns -->
-    <div class="aw-footer__cols">
-      <section class="aw-footer__col" aria-label="Contact">
-        <h3 class="aw-footer__title">Contact</h3>
-
-        <dl class="aw-footer__dl">
-          <div class="aw-footer__row">
-            <dt>전화</dt>
-            <dd><a class="aw-footer__link" href="tel:010-7566-9572">010-7566-9572</a></dd>
-          </div>
-          <div class="aw-footer__row">
-            <dt>주소</dt>
-            <dd>김해시 흥동 39-5</dd>
-          </div>
-          <div class="aw-footer__row">
-            <dt>상담</dt>
-            <dd>빠른 답변 · 정확한 견적 · 주문/재단 안내</dd>
-          </div>
-        </dl>
-
-        <div class="aw-footer__cta">
-          <a class="aw-footer__btn" href="#competitors">경쟁사 분석 보기</a>
-          <a class="aw-footer__btn aw-footer__btn--ghost" href="#roadmap">로드맵 확인</a>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="label">타깃 시장</span>
+          <strong class="value">DIY & B2B</strong>
+          <span class="trend">혼합 모델</span>
         </div>
-      </section>
-
-      <section class="aw-footer__col" aria-label="Quick Links">
-        <h3 class="aw-footer__title">Quick Links</h3>
-        <ul class="aw-footer__list">
-          <li><a class="aw-footer__link" href="#overview">Overview</a></li>
-          <li><a class="aw-footer__link" href="#positions">Positions</a></li>
-          <li><a class="aw-footer__link" href="#competitors">Competitors</a></li>
-          <li><a class="aw-footer__link" href="#strategy">Strategy</a></li>
-          <li><a class="aw-footer__link" href="#roadmap">Roadmap</a></li>
-        </ul>
-      </section>
-
-      <section class="aw-footer__col" aria-label="Notice">
-        <h3 class="aw-footer__title">Notice</h3>
-        <p class="aw-footer__note">
-          본 페이지는 내부 전략/벤치마킹 목적의 분석 자료입니다.
-          시장 정보는 시점에 따라 변동될 수 있으며, 실행 전 최신 데이터로 재검증을 권장합니다.
-        </p>
-      </section>
+        <div class="kpi-card">
+          <span class="label">분석한 경쟁사 수</span>
+          <strong class="value">10</strong>
+          <span class="trend">주요 경쟁사</span>
+        </div>
+        <div class="kpi-card">
+          <span class="label">성장 목표</span>
+          <strong class="value">빅파워</strong>
+          <span class="trend">6개월 내</span>
+        </div>
+        <div class="kpi-card">
+          <span class="label">핵심 전략</span>
+          <strong class="value">신뢰 + 콘텐츠</strong>
+          <span class="trend">서비스 차별화</span>
+        </div>
+      </div>
     </div>
 
-    <!-- Bottom -->
-    <div class="aw-footer__bottom">
-      <div class="aw-footer__meta">
-        <span class="aw-footer__copy">© 2026 ALPSWOOD Strategy Team. All rights reserved.</span>
-        <span class="aw-footer__dot" aria-hidden="true">•</span>
-        <span class="aw-footer__credit">Designed by <strong>알리</strong></span>
+    <div class="hero-bg-accent"></div>
+  </header>
+
+  <main>
+
+    <!-- Section: Market Positioning Map -->
+    <section id="market-map" class="section-container scroll-reveal">
+      <div class="section-header">
+        <h2>시장 포지셔닝 맵</h2>
+        <p>시장 내 주요 경쟁사들의 위치와 ALPSWOOD가 지향해야 할 Blue Ocean</p>
       </div>
 
-      <div class="aw-footer__mini">
-        <span class="aw-footer__miniitem">TEL: 010-7566-9572</span>
-        <span class="aw-footer__dot" aria-hidden="true">•</span>
-        <span class="aw-footer__miniitem">ADDR: 김해 흥동 39-5</span>
+      <div class="matrix-container">
+        <!-- X-Y Axis Labels -->
+        <div class="axis-y-top">고가 · 프리미엄</div>
+        <div class="axis-y-bottom">저가 · 보급형</div>
+        <div class="axis-x-left">자재 중심</div>
+        <div class="axis-x-right">솔루션 · 서비스 중심</div>
+
+        <!-- Quadrants -->
+        <div class="quadrant q1">
+          <span class="q-label">프리미엄 솔루션</span>
+          <div class="competitor-dot" style="top: 20%; left: 80%;" data-name="제이J우드">제이J우드</div>
+          <div class="competitor-dot" style="top: 30%; left: 70%;" data-name="이우드">이우드</div>
+          <div class="competitor-dot target-dot pulsate" style="top: 35%; left: 85%;" data-name="ALPSWOOD (Target)">ALPSWOOD</div>
+        </div>
+
+        <div class="quadrant q2">
+          <span class="q-label">고급 자재</span>
+          <div class="competitor-dot" style="top: 25%; left: 20%;" data-name="다윈씨엔아이">다윈씨엔아이</div>
+          <div class="competitor-dot" style="top: 40%; left: 30%;" data-name="메인우드">메인우드</div>
+        </div>
+
+        <div class="quadrant q3">
+          <span class="q-label">범용 자재 시장</span>
+          <div class="competitor-dot" style="top: 80%; left: 20%;" data-name="목재나라">목재나라</div>
+          <div class="competitor-dot" style="top: 70%; left: 30%;" data-name="독도철강">독도철강</div>
+        </div>
+
+        <div class="quadrant q4">
+          <span class="q-label">서비스·DIY 특화</span>
+          <div class="competitor-dot" style="top: 60%; left: 80%;" data-name="우드스토어">우드스토어</div>
+          <div class="competitor-dot" style="top: 65%; left: 70%;" data-name="우드엔락">우드엔락</div>
+          <div class="competitor-dot" style="top: 75%; left: 75%;" data-name="아마존우드">아마존우드</div>
+        </div>
+
+        <!-- Cross Lines -->
+        <div class="line-x"></div>
+        <div class="line-y"></div>
+      </div>
+    </section>
+
+    <!-- Section: Competitor Benchmarking -->
+    <section id="competitors" class="section-container scroll-reveal">
+      <div class="section-header">
+        <h2>경쟁사 심층 분석</h2>
+        <p>10개 핵심 경쟁사의 생존 전략과 약점 분석 (카드를 클릭하면 상세 분석이 열립니다)</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="material">자재/건축</button>
+        <button class="filter-btn" data-filter="diy">DIY/소품</button>
+        <button class="filter-btn" data-filter="special">특수/합성목</button>
+      </div>
+
+      <div class="cards-grid" id="competitor-grid">
+        <!-- Javascript will populate this -->
+      </div>
+    </section>
+
+    <!-- Section: Comparison Matrix -->
+    <section id="comparison" class="section-container scroll-reveal">
+      <div class="section-header">
+        <h2>전략 비교</h2>
+        <p>주요 전략 요소별 경쟁사 vs ALPSWOOD 비교</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="strategy-table">
+          <thead>
+            <tr>
+              <th>브랜드</th>
+              <th>가격 전략</th>
+              <th>타깃 고객</th>
+              <th>핵심 차별점</th>
+              <th>약점</th>
+            </tr>
+          </thead>
+          <tbody id="comparison-table-body">
+            <!-- JS populated -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section: ALPSWOOD Strategy (SWOT) -->
+    <section id="strategy" class="section-container scroll-reveal">
+      <div class="section-header">
+        <h2>ALPSWOOD 성장 전략</h2>
+        <p>SWOT 분석 기반의 교차 전략 및 실행 방안</p>
+      </div>
+
+      <div class="swot-grid">
+        <div class="swot-box strength">
+          <h3>Strength (S)</h3>
+          <ul class="swot-list">
+            <li>소싱 및 선별 능력</li>
+            <li>유연한 의사결정</li>
+            <li>고객 중심 마인드셋</li>
+          </ul>
+        </div>
+
+        <div class="swot-box weakness">
+          <h3>Weakness (W)</h3>
+          <ul class="swot-list">
+            <li>낮은 인지도/리뷰 0</li>
+            <li>초기 마케팅 자금 한계</li>
+          </ul>
+        </div>
+
+        <div class="swot-box opportunity">
+          <h3>Opportunity (O)</h3>
+          <ul class="swot-list">
+            <li>DIY/집꾸미기 트렌드</li>
+            <li>기존 업체의 불친절함</li>
+            <li>소량 재단 니즈 증가</li>
+          </ul>
+        </div>
+
+        <div class="swot-box threat">
+          <h3>Threat (T)</h3>
+          <ul class="swot-list">
+            <li>원자재가 상승</li>
+            <li>플랫폼(알리/테무) 공습</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="execution-cards">
+        <div class="exec-card so-strategy">
+          <div class="tag">S-O Strategy</div>
+          <h4>친절한 목재소 브랜딩</h4>
+          <p>기존 업체의 불친절함을 기회로, 소량/정밀 재단 니즈를 적극 수용하여 ‘DIY 성지’로 포지셔닝</p>
+        </div>
+
+        <div class="exec-card st-strategy">
+          <div class="tag">S-T Strategy</div>
+          <h4>서비스 & 콘텐츠 무장</h4>
+          <p>단순 자재 판매를 넘어 가공 서비스와 교육 콘텐츠를 결합하여 저가 공산품 공습을 방어</p>
+        </div>
+
+        <div class="exec-card wo-strategy">
+          <div class="tag">W-O Strategy</div>
+          <h4>시드 리뷰 & 바이럴</h4>
+          <p>목공 커뮤니티 무료 나눔 이벤트 등을 통해 1개월 내 ‘진성 리뷰 100개’ 확보에 집중</p>
+        </div>
+
+        <div class="exec-card wt-strategy">
+          <div class="tag">W-T Strategy</div>
+          <h4>Lean & Niche</h4>
+          <p>마진율이 높고 파손이 적은 ‘소품/하드우드’ 카테고리 핀셋 공략으로 초기 리스크를 최소화</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Roadmap -->
+    <section id="roadmap" class="section-container scroll-reveal">
+      <div class="section-header">
+        <h2>성장 로드맵 (0~6개월)</h2>
+        <p>단계별 실행 목표와 달성 지표</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <!-- Month 0-1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="phase-badge">Phase 1</span>
+            <h3>기반 구축 (0~1개월)</h3>
+            <p class="goal"><strong>목표:</strong> 상품 50개 등록, 리뷰 10개, 찜 50개</p>
+            <ul class="checklist">
+              <li>상세페이지 템플릿(신뢰형) 구축</li>
+              <li>체험단 운영 (초기 리뷰 확보)</li>
+              <li>배송 파손 방지 시스템(포장) 확립</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 1-3 -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="phase-badge">Phase 2</span>
+            <h3>성장 가속 (1~3개월)</h3>
+            <p class="goal"><strong>목표:</strong> 파워 등급 달성, 메인 키워드 노출</p>
+            <ul class="checklist">
+              <li>‘한 달 사용 리뷰’ 이벤트 강화</li>
+              <li>지식인/블로그 바이럴 마케팅</li>
+              <li>기획전: “망치질 한 번으로 끝” 세트 출시</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 3-6 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="phase-badge">Phase 3</span>
+            <h3>확장 단계 (3~6개월)</h3>
+            <p class="goal"><strong>목표:</strong> 빅파워 도전, 월 매출 안정화</p>
+            <ul class="checklist">
+              <li>카테고리 확장 (철물, 오일 등 연관상품)</li>
+              <li>유튜브 숏폼(Reels) 콘텐츠 시작</li>
+              <li>재구매 고객 대상 CRM (시크릿 쿠폰)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 6+ -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="phase-badge">Phase 4</span>
+            <h3>브랜딩 단계 (6개월+)</h3>
+            <p class="goal"><strong>목표:</strong> Category Killer 등극</p>
+            <ul class="checklist">
+              <li>ALPSWOOD PB 상품 출시</li>
+              <li>오프라인 쇼룸/공방 연계 검토</li>
+              <li>B2B 전용몰 오픈</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (영문 유지 영역 포함) -->
+  <footer class="aw-footer" role="contentinfo">
+    <div class="aw-footer__wrap">
+
+      <!-- Brand -->
+      <div class="aw-footer__brand">
+        <div class="aw-footer__logo">ALPSWOOD</div>
+        <p class="aw-footer__tagline">
+          목재 시장의 정보 비대칭을 줄이고, 초보자부터 전문가까지 “실패 없는 선택”을 돕는
+          <span class="aw-footer__hl">Wood Intelligence Platform</span>입니다.
+          데이터 기반 소싱, 고객 중심 커스텀 재단, 투명한 가격으로
+          대한민국 No.1 온라인 목재 플랫폼을 지향합니다.
+        </p>
+
+        <div class="aw-footer__badges" aria-label="서비스 핵심 가치">
+          <span class="aw-badge">데이터 기반 소싱</span>
+          <span class="aw-badge">커스텀 재단</span>
+          <span class="aw-badge">투명한 가격</span>
+          <span class="aw-badge">빠른 상담</span>
+        </div>
+      </div>
+
+      <!-- Info Columns -->
+      <div class="aw-footer__cols">
+        <section class="aw-footer__col" aria-label="Contact">
+          <h3 class="aw-footer__title">Contact</h3>
+
+          <dl class="aw-footer__dl">
+            <div class="aw-footer__row">
+              <dt>전화</dt>
+              <dd><a class="aw-footer__link" href="tel:010-7566-9572">010-7566-9572</a></dd>
+            </div>
+            <div class="aw-footer__row">
+              <dt>주소</dt>
+              <dd>김해시 흥동 39-5</dd>
+            </div>
+            <div class="aw-footer__row">
+              <dt>상담</dt>
+              <dd>빠른 답변 · 정확한 견적 · 주문/재단 안내</dd>
+            </div>
+          </dl>
+
+          <div class="aw-footer__cta">
+            <a class="aw-footer__btn" href="#competitors">경쟁사 분석 보기</a>
+            <a class="aw-footer__btn aw-footer__btn--ghost" href="#roadmap">로드맵 확인</a>
+          </div>
+        </section>
+
+        <section class="aw-footer__col" aria-label="Quick Links">
+          <h3 class="aw-footer__title">Quick Links</h3>
+          <ul class="aw-footer__list">
+            <li><a class="aw-footer__link" href="#overview">개요</a></li>
+            <li><a class="aw-footer__link" href="#market-map">시장 포지션</a></li>
+            <li><a class="aw-footer__link" href="#competitors">경쟁사 분석</a></li>
+            <li><a class="aw-footer__link" href="#strategy">전략</a></li>
+            <li><a class="aw-footer__link" href="#roadmap">로드맵</a></li>
+          </ul>
+        </section>
+
+        <section class="aw-footer__col" aria-label="Notice">
+          <h3 class="aw-footer__title">Notice</h3>
+          <p class="aw-footer__note">
+            본 페이지는 내부 전략/벤치마킹 목적의 분석 자료입니다.
+            시장 정보는 시점에 따라 변동될 수 있으며, 실행 전 최신 데이터로 재검증을 권장합니다.
+          </p>
+        </section>
+      </div>
+
+      <!-- Bottom -->
+      <div class="aw-footer__bottom">
+        <div class="aw-footer__meta">
+          <span class="aw-footer__copy">© 2026 ALPSWOOD Strategy Team. All rights reserved.</span>
+          <span class="aw-footer__dot" aria-hidden="true">•</span>
+          <span class="aw-footer__credit">Designed by <strong>알리</strong></span>
+        </div>
+
+        <div class="aw-footer__mini">
+          <span class="aw-footer__miniitem">TEL: 010-7566-9572</span>
+          <span class="aw-footer__dot" aria-hidden="true">•</span>
+          <span class="aw-footer__miniitem">ADDR: 김해 흥동 39-5</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Full Screen Modal -->
+  <div id="detail-modal" class="modal-overlay">
+    <div class="modal-container">
+      <button class="close-modal" aria-label="모달 닫기">&times;</button>
+
+      <div class="modal-header">
+        <span class="modal-category-badge">Category Badge</span>
+        <h2 class="modal-title">Competitor Name</h2>
+        <div class="modal-tags">
+          <!-- populated by js -->
+        </div>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="overview">개요</button>
+        <button class="tab-btn" data-tab="strategy">핵심 전략</button>
+        <button class="tab-btn" data-tab="ux">UX · 콘텐츠</button>
+        <button class="tab-btn" data-tab="keywords">주요 키워드</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="tab-overview" class="tab-content active">
+          <!-- JS populated -->
+        </div>
+        <div id="tab-strategy" class="tab-content">
+          <!-- JS populated -->
+        </div>
+        <div id="tab-ux" class="tab-content">
+          <!-- JS populated -->
+        </div>
+        <div id="tab-keywords" class="tab-content">
+          <!-- JS populated -->
+        </div>
       </div>
     </div>
   </div>
-</footer>
 
-    <!-- Full Screen Modal -->
-    <div id="detail-modal" class="modal-overlay">
-        <div class="modal-container">
-            <button class="close-modal">&times;</button>
-            <div class="modal-header">
-                <span class="modal-category-badge">Category Badge</span>
-                <h2 class="modal-title">Competitor Name</h2>
-                <div class="modal-tags">
-                    <!-- populated by js -->
-                </div>
-            </div>
-            
-            <div class="modal-tabs">
-                <button class="tab-btn active" data-tab="overview">Overview</button>
-                <button class="tab-btn" data-tab="strategy">Key Strategy</button>
-                <button class="tab-btn" data-tab="ux">UX/Content</button>
-                <button class="tab-btn" data-tab="keywords">Keywords</button>
-            </div>
-            <div class="modal-body">
-                <div id="tab-overview" class="tab-content active">
-                    <!-- JS populated -->
-                </div>
-                <div id="tab-strategy" class="tab-content">
-                    <!-- JS populated -->
-                </div>
-                <div id="tab-ux" class="tab-content">
-                    <!-- JS populated -->
-                </div>
-                <div id="tab-keywords" class="tab-content">
-                    <!-- JS populated -->
-                </div>
-            </div>
-        </div>
-    </div>
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
-
 </html>
